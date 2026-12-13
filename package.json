@@ -1,0 +1,1 @@
+{"description":"ARA 353 — Teoria de Morse em JavaScript (família ARA, de allyxzs). Zero dependências.","engines":{"node":">=20"},"license":"MIT","name":"ara353","scripts":{"demo":"node src/main.js demo","grafico":"node tools/gerar-svg.js","test":"node tests/testes.js"},"version":"1.0.0"}
