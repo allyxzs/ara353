@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" rx="48" fill="#0d1117"/>
+  <rect x="10" y="10" width="340" height="340" rx="42" fill="none" stroke="#58a6ff" stroke-width="3"/>
+  <ellipse cx="180" cy="180" rx="105" ry="78" fill="none" stroke="#30363d" stroke-width="3"/>
+  <ellipse cx="180" cy="180" rx="58" ry="34" fill="none" stroke="#1f6feb" stroke-width="2"/>
+  <line x1="60" y1="102" x2="300" y2="102" stroke="#3fb950" stroke-width="2" stroke-dasharray="7 6"/>
+  <line x1="60" y1="258" x2="300" y2="258" stroke="#d29922" stroke-width="2" stroke-dasharray="7 6"/>
+  <circle cx="180" cy="102" r="10" fill="#d29922"/>
+  <circle cx="75" cy="180" r="10" fill="#58a6ff"/>
+  <circle cx="285" cy="180" r="10" fill="#58a6ff"/>
+  <circle cx="180" cy="258" r="10" fill="#3fb950"/>
+  <text x="180" y="332" fill="#e6edf3" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">ARA 353</text>
+</svg>
