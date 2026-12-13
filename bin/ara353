@@ -1,0 +1,18 @@
+#!/bin/sh
+# Lançador do ARA 353 — Teoria de Morse em JavaScript.
+# Acha o Node via $NODE, PATH ou caminhos usuais; zero dependências.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ -n "${NODE:-}" ] && [ -x "$NODE" ]; then
+  exec "$NODE" "$DIR/src/main.js" "$@"
+fi
+if command -v node >/dev/null 2>&1; then
+  exec node "$DIR/src/main.js" "$@"
+fi
+for candidato in /usr/bin/node /usr/local/bin/node /opt/homebrew/bin/node "$HOME/.nvm/versions/node/default/bin/node"; do
+  if [ -x "$candidato" ]; then
+    exec "$candidato" "$DIR/src/main.js" "$@"
+  fi
+done
+echo "Erro: Node.js não encontrado (procurei \$NODE, PATH e caminhos usuais)." >&2
+echo "Instale o Node 20+ (https://nodejs.org)." >&2
+exit 1
